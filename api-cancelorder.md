@@ -4,7 +4,7 @@
 
 ## URL
 
-  `http://122.8.148.106/api/v1/cancelOrder/<brokerCode>`
+  `http://122.8.148.106/robot/api/v1/cancelOrder/<brokerCode>`
 
 ## Method:
 

@@ -4,7 +4,7 @@
 
 ## URL
 
-  `http://122.8.148.106/api/v1/symbol/<brokerCode>/<accountNo>?symbol=<symbol>`
+  `http://122.8.148.106/robot/api/v1/symbol/<brokerCode>/<accountNo>?symbol=<symbol>`
 
 ## Method:
 
