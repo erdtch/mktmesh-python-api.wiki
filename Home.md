@@ -31,14 +31,14 @@ pip install crython
 ## MKTMesh API
 
 - [Historical Market Tick Data](api-data-tick)
-- [Historical Market Candle stick Data](api-data-candlestick.md)
-- [Place Order](api-placeorder.md)
-- [Cancel Order](api-cancelorder.md)
-- [Order Information](api-orderinfo.md)
-- [Account Information](api-accountinfo.md)
-- [Portfolio Information](api-portfolioinfo.md)
-- [Bid/Offer](api-bidoffer.md)
-- [Symbol Info](api-symbolinfo.md)
+- [Historical Market Candle stick Data](api-data-candlestick)
+- [Place Order](api-placeorder)
+- [Cancel Order](api-cancelorder)
+- [Order Information](api-orderinfo)
+- [Account Information](api-accountinfo)
+- [Portfolio Information](api-portfolioinfo)
+- [Bid/Offer](api-bidoffer)
+- [Symbol Info](api-symbolinfo)
 - [Realtime Market Data Example](https://github.com/erdtch/mktmesh-python-api/tree/main/realtime)
 
 You can check out the example source code here.
