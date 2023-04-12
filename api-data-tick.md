@@ -1,29 +1,29 @@
-#Ticker Data
+# Ticker Data
 ----
   Returns json data about ticker [date, price, volume].
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/data/tick/<brokerCode>/<accountNo>`
   
-##Method:
+## Method:
 
   `GET`
 
-##Required:
+## Required:
 
   Header : `X-API-KEY`
   
-##URL Params
+## URL Params
    - `symbol=[string]`
    - `startTime=[yyyy-MM-dd HH:mm:ss]`
    - `endTime=[yyyy-MM-dd HH:mm:ss]`
 
-##Sample Params
+## Sample Params
 
 `?symbol=PTT&startTime=2018-08-15 00:00:00&endTime=2018-08-17 00:00:00`
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -37,7 +37,7 @@ Time                    Last     Volume
 ...
 ```
 
-##Error Response:
+## Error Response:
 
  * **Code:** 200 
 

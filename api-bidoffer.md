@@ -1,24 +1,24 @@
-#Bid/Offer
+# Bid/Offer
 ----
   Returns json data about bid/offer information.
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/bidoffer/<brokerCode>/<accountNo>`
 
-##Method:
+## Method:
 
   `POST`
 
-##Required
+## Required
   Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
  
 
-##Payload
+## Payload
 
  - `symbols` : symbol list
 
-##Sample Payload
+## Sample Payload
 
 ```
 { "symbols" :
@@ -29,7 +29,7 @@
 }
 ```
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -137,7 +137,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 

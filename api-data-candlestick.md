@@ -1,20 +1,20 @@
-#Candle stick Data
+# Candle stick Data
 ----
   Returns candle stick data [Date, Open, High, Low, Close, Volume].
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/data/candlestick/<brokerCode>/<accountNo>`
 
-##Method:
+## Method:
 
   `GET`
 
-##Required:
+## Required:
 
   Header : `X-API-KEY`
   
-##URL Params
+## URL Params
   - `symbol=[string]`
   - `timeframe=[1, 5, 15, 60, D]`
   - `startTime=[yyyy-MM-dd]`
@@ -24,7 +24,7 @@
 
 `?timeframe=W&symbol=PTT&startTime=2018-03-01&endTime=2018-08-18`
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -38,7 +38,7 @@ Time,Open,High,Low,Close,Volume,Open Interest
 ......
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200 
 

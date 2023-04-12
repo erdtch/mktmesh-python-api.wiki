@@ -1,20 +1,20 @@
-#Get Account Info
+# Get Account Info
 ----
   Returns json data about account.
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/account/<brokerCode>/<accountNo>`
 
-##Method:
+## Method:
 
   `GET`
 
-##Required:
+## Required:
 
    Header : `X-API-KEY`
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -43,7 +43,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 

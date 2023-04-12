@@ -1,20 +1,20 @@
-#Cancel Order
+# Cancel Order
 ----
   Cancel placed order.
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/cancelOrder/<brokerCode>`
 
-##Method:
+## Method:
 
   `POST`
 
-##Required:
+## Required:
 
   Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
 
-##Payload
+## Payload
   - `accountNo` : your account number
   - `orderNo` : Order number that you want to cancel
   - `symbol` : product symbol
@@ -27,7 +27,7 @@
     * *MP-MKT*
     * *MP-MTL* 
 
-##Sample Payload
+## Sample Payload
 
 ```
 {  
@@ -39,7 +39,7 @@
 }
 ```
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -54,7 +54,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 

@@ -1,19 +1,19 @@
-#Portfolio Info
+# Portfolio Info
 ----
   Returns json data about portfolio.
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/portfolio/<brokerCode>/<accountNo>`
 
-##Method:
+## Method:
 
   `GET`
 
-##Required:
+## Required:
    Header : `X-API-KEY`
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -76,7 +76,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 

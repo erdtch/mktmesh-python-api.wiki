@@ -2,13 +2,13 @@
 
 ## Prerequisite
 
-### Generate API KEY from MKTMesh website
+## Generate API KEY from MKTMesh website
 http://122.8.148.106/main/stock/
 
 1. Login with Facebook
 2. Menu SETTING->API->GENERATE API KEY
 
-### Prepare Python library.
+## Prepare Python library.
 
 ```shell
 # Realtime AMPQ client for Python

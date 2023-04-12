@@ -1,20 +1,20 @@
-#Place Order
+# Place Order
 ----
   Send place order to backend broker
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/placeOrder/<brokerCode>`
 
-##Method:
+## Method:
 
   `POST`
 
-##Required
+## Required
   Header : `X-API-KEY: <XXXXXX>` , `Content-Type: application/json`
  
 
-##Payload
+## Payload
 
  - `accountNo` : your account number
  - `symbol` : product symbol
@@ -46,7 +46,7 @@
   -  `note`
   -  `ttf`
 
-##Sample Payload
+## Sample Payload
 
 ```
 {  
@@ -66,7 +66,7 @@
 }
 ```
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -81,7 +81,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 

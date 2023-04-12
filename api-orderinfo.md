@@ -1,20 +1,20 @@
-#Order Info
+# Order Info
 ----
   Returns json data about order information.
 
-##URL
+## URL
 
   `http://122.8.148.106/api/v1/order/<brokerCode>/<accountNo>`
 
-##Method:
+## Method:
 
   `GET`
 
-##Required:
+## Required:
 
   Header : `X-API-KEY`
 
-##Success Response:
+## Success Response:
 
   * **Code:** 200
 
@@ -64,7 +64,7 @@
 }
 ```
 
-##Error Response:
+## Error Response:
 
   * **Code:** 200
 
