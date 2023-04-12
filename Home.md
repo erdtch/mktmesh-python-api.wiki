@@ -30,7 +30,7 @@ pip install crython
 ```
 ## MKTMesh API
 
-- [Historical Market Tick Data](api-data-tick.md)
+- [Historical Market Tick Data](api-data-tick)
 - [Historical Market Candle stick Data](api-data-candlestick.md)
 - [Place Order](api-placeorder.md)
 - [Cancel Order](api-cancelorder.md)
